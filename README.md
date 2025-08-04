@@ -19,7 +19,6 @@
 ## 📈 Featured Projects
 
 - [finanacer-api](https://github.com/venkatasaikatepalli/finanacer-api): Java-based finance API
-- [CareStack](https://github.com/adithyagurusai/CareStack)
 - [Jaundice_Predection](https://github.com/adithyagurusai/Jaundice_Predection): ML for health prediction
 - [querypdf](https://github.com/adithyagurusai/querypdf): Python PDF query tool
 
