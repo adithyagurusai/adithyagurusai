@@ -12,8 +12,8 @@ About Me
 🛠️ Tech Stack
 
 - Languages: Java, Python, SQL
-- Frameworks/Libraries: Spring Boot, Maven
-- Databases: MySQL
+- Frameworks/Libraries: Spring Boot, Fast API
+- Databases: MySQL, SQLite3
 - Tools: Git, GitHub
 - Cloud: AWS Lambda, AWS Amplify
 
