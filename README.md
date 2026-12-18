@@ -109,7 +109,7 @@ Check my [repositories](https://github.com/adithyagurusai?tab=repositories) for 
 
 <img src="https://streak-stats.demolab.com?user=adithyagurusai&hide_border=true&background=0D1117&ring=68D391&fire=68D391&currStreakLabel=68D391&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub contribution streak">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adithyagurusai&bg_color=0D1117&color=C9D1D9&line=68D391&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph">
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=adithyagurusai&bg_color=0D1117&color=C9D1D9&line=68D391&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph">
 
 </div>
 
