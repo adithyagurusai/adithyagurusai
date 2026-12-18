@@ -1,0 +1,33 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101916"/>
+      <stop offset="1" stop-color="#172923"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="70" x2="750" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9AE6B4"/>
+      <stop offset="1" stop-color="#38A169"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#B7E4C7" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#grid)"/>
+  <circle cx="1040" cy="70" r="180" fill="#38A169" fill-opacity=".10"/>
+  <circle cx="1080" cy="270" r="125" fill="#9AE6B4" fill-opacity=".07"/>
+  <path d="M870 0L1200 0L1200 320" stroke="#9AE6B4" stroke-opacity=".15" stroke-width="2"/>
+  <text x="78" y="88" fill="#9AE6B4" font-family="monospace" font-size="18" letter-spacing="5">HELLO, WORLD</text>
+  <text x="76" y="166" fill="#F0FDF4" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700">I'm Adithya.</text>
+  <text x="80" y="211" fill="#C8D8CE" font-family="Arial, Helvetica, sans-serif" font-size="23">I build useful software, one problem at a time.</text>
+  <rect x="80" y="244" width="10" height="10" rx="2" fill="#68D391"/>
+  <text x="103" y="255" fill="#9AE6B4" font-family="monospace" font-size="15">BACKEND DEVELOPMENT  /  PRODUCT ENGINEERING</text>
+  <g transform="translate(910 105)" stroke="#9AE6B4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".85">
+    <path d="M0 0H190V110H0V0Z" stroke-opacity=".35"/>
+    <path d="M0 22H190" stroke-opacity=".35"/>
+    <circle cx="16" cy="11" r="3" fill="#9AE6B4" stroke="none"/>
+    <circle cx="29" cy="11" r="3" fill="#9AE6B4" stroke="none" opacity=".6"/>
+    <circle cx="42" cy="11" r="3" fill="#9AE6B4" stroke="none" opacity=".35"/>
+    <path d="M27 53L44 67L27 81M62 82H112" />
+  </g>
+</svg>
